@@ -1,0 +1,16 @@
+spring:
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:mem:course_selection;MODE=MySQL;DATABASE_TO_LOWER=TRUE;CASE_INSENSITIVE_IDENTIFIERS=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  sql:
+    init:
+      mode: never
+
+app:
+  jwt:
+    secret: course-selection-demo-secret-key-please-change
+    expiration-minutes: 120
+  cors:
+    allowed-origins: http://localhost:5173
